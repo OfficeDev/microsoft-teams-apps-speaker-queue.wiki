@@ -25,3 +25,7 @@ It needs to be installed in a meeting invite. Just follow the steps below:
 # I’m trying to setup Speaker Queue in my invite and there is no + button to include a new app. What do I need to do?
 
 You need to create the meeting invite, include at least one participant, and send it. Then you can come back to edit the invite and you will see the + button available.
+
+# What are the languages available today? 
+
+At this moment only English is available. However, Speaker Queue is a Power Apps based template, you can edit it and change the labels to your language.
