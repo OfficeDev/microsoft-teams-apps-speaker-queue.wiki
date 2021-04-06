@@ -2,9 +2,8 @@ Speaker Queue is a Teams meetings extensibility application created to improve y
 
 # Roles involved in Speaker Queue App
 
-![](ddd)
-![](images/Speaker_Queue_Roles.png)
+[[images/Speaker_Queue_Roles.png]]
 
 # Meeting lifecycle with Speaker Queue 
 
-![[images/Speaker_Queue_Lifecycle.png]]
+[[images/Speaker_Queue_Lifecycle.png]]
