@@ -88,6 +88,24 @@ Now that you have created the Teams app, you will load it to Teams and publish i
 5. Click Upload for <YOUR COMPANY> and select the zip file you created previously with the manifest file and the two icon files.
 1. Your application will be published and will be available for all users. Remember that only users in the Teams team created will have access to the app by default. If you need to give access to additional users, please follow the steps documented in the “Sharing the Power App with users outside the team” topic ahead in this document.
 
+## Publish the Application
+
+1.	Open teams, then click Power Apps.
+2.	Now click on Build on the top of the screen or on See more just below the Recent apps box.
+3.	On the left side, select the Teams team where the Speaker Queue application was installed.
+4.	Click on Speaker Queue app to open it in edit mode
+5.	Now you will see a button named Publish to Teams on the top right corner of the screen. Click it. 
+6.	On the Publish window, click Next.
+7.	Now you will see all the channels for the team where you installed the Speaker Queue app.
+8.	Just select one of the channels and click + on the right side of the channel name. You will install the app in one tab just to publish the application. Later we can remove the tab. On the image below I select the General channel and the Speaker Queue app was installed there. 
+
+ 
+9.	Click Save and close. 
+10.	Go to the channel where you installed the app and check if a new tab was created with the Speaker Queue app. Click it to test. You will receive a message saying the app needs to run inside a invite.
+11.	Now you can go to the invite, edit and add the Speaker Queue application.
+
+
+
 ## (Optional) Sharing the Power App with users outside the team
 
 By the default, instructions provided in this document show the process to share the Power App with members of a Teams team created to host the Power App application and dataflex tables. There is a way to share the application with users that are not members of the team. The following steps describe how to share the application using a security group.
