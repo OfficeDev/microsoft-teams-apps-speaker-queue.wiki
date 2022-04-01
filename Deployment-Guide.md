@@ -71,7 +71,7 @@ Now you need to create a teams application pointing to the Power App. That way y
 11. Save the manifest.json file.
 1. Create a zip file with the manifest.json, icon-color.png and icon-outline.png files. Make sure all those files are in the root of the zip file.
 
-## Publishing the App in Teams
+## Uploading the App 
 
 Now that you have created the Teams app, you will load it to Teams and publish it to your company. 
 
