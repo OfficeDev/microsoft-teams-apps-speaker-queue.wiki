@@ -97,14 +97,10 @@ Now that you have created the Teams app, you will load it to Teams and publish i
 5.	Now you will see a button named Publish to Teams on the top right corner of the screen. Click it. 
 6.	On the Publish window, click Next.
 7.	Now you will see all the channels for the team where you installed the Speaker Queue app.
-8.	Just select one of the channels and click + on the right side of the channel name. You will install the app in one tab just to publish the application. Later we can remove the tab. On the image below I select the General channel and the Speaker Queue app was installed there. 
-
- 
+8.	Just select one of the channels and click + on the right side of the channel name. You will install the app in one tab just to publish the application. 
 9.	Click Save and close. 
-10.	Go to the channel where you installed the app and check if a new tab was created with the Speaker Queue app. Click it to test. You will receive a message saying the app needs to run inside a invite.
+10.	Go to the channel where you installed the app and check if a new tab was created with the Speaker Queue app. Click it to test. You will receive a message saying the app needs to run inside an invite.
 11.	Now you can go to the invite, edit and add the Speaker Queue application.
-
-
 
 ## (Optional) Sharing the Power App with users outside the team
 
